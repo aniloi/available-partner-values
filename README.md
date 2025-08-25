@@ -1,4 +1,4 @@
-# Unmapped and Inactive Value Finder for New Partner Onboarding
+# Available Value Finder for New Partner Onboarding
 
 This repository provides Python scripts to compare values from CSV files against the DynamoDB `bo.wlps` table and output unmapped/inactive values for `wlpID`, `prefix`, and `contraSubAccount` keys.
 
@@ -21,6 +21,13 @@ This repository provides Python scripts to compare values from CSV files against
 
 ```bash
 git clone git@github.com:aniloi/available-partner-values.git
+```
+
+2. **Create and activate a virtual environment**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
 ```
 
 2. **Install dependencies:**
