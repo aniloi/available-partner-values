@@ -11,7 +11,7 @@ env/
 
 # Output and resource folders
 output/
-resources/*.csv
+#resources/*.csv
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
